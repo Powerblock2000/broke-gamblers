@@ -1,0 +1,246 @@
+[gd_scene format=3 uid="uid://3xfy16vcr11x"]
+
+[ext_resource type="Script" uid="uid://bjx4fg2xlr0dg" path="res://Gambling/gambling.gd" id="1_lhdg6"]
+
+[sub_resource type="Theme" id="Theme_lhdg6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lhdg6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rjmle"]
+font_size = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_fjbfw"]
+font_size = 44
+font_color = Color(0, 0.64, 0.1813333, 1)
+
+[node name="Gambling" type="Control" unique_id=1039648389]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_lhdg6")
+script = ExtResource("1_lhdg6")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1088481705]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=748459551]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=188521872]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/PanelContainer" unique_id=1165346070]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer" unique_id=1966568656]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Control" type="Control" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=886675071]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Money" type="Label" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer/Control" unique_id=1029889140]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "$0.00"
+horizontal_alignment = 1
+vertical_alignment = 1
+resize_font_to_fit = true
+
+[node name="Slots" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=2081171728]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Slots"
+
+[node name="Sports" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=919206432]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Sports"
+
+[node name="Predict" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=869985482]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Prediction"
+
+[node name="LootBoxes" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1081427891]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Boxes"
+
+[node name="HorseRacing" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1609083285]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Horse Racing"
+
+[node name="ScratchOff" type="Button" parent="MarginContainer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=593874869]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "Scratch Off"
+
+[node name="Gambling Area" type="Control" parent="MarginContainer/HBoxContainer" unique_id=148032244]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=2131374234]
+custom_minimum_size = Vector2(251, 0)
+layout_mode = 2
+
+[node name="Goal" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=904174452]
+layout_mode = 2
+offset_transform_enabled = true
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/Goal" unique_id=420927976]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/Goal/MarginContainer" unique_id=1863731183]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Goal/MarginContainer/VBoxContainer" unique_id=1873081340]
+layout_mode = 2
+text = "Current Goal: "
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/VBoxContainer/Goal/MarginContainer/VBoxContainer" unique_id=1307002445]
+layout_mode = 2
+
+[node name="CurrentGoalLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Goal/MarginContainer/VBoxContainer" unique_id=2140580274]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Become the Richest Person in the world"
+autowrap_mode = 3
+
+[node name="Leaderboard" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=608561744]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard" unique_id=1887059202]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer" unique_id=175787317]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer/VBoxContainer" unique_id=1065066469]
+layout_mode = 2
+text = "Richest People Leaderboard"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer/VBoxContainer" unique_id=820112856]
+layout_mode = 2
+
+[node name="No1RichestLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer/VBoxContainer" unique_id=991747943]
+layout_mode = 2
+text = "1. Mlon Eusk"
+
+[node name="No2RichestLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer/VBoxContainer" unique_id=937423005]
+layout_mode = 2
+text = "2. Beff Jezos"
+
+[node name="No3RichestLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Leaderboard/MarginContainer/VBoxContainer" unique_id=488250851]
+layout_mode = 2
+text = "3. Zark Muckerberg"
+
+[node name="Shop" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1423291605]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/Shop" unique_id=260141574]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Control" type="Control" parent="MarginContainer/HBoxContainer/VBoxContainer/Shop/MarginContainer" unique_id=1121776755]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/Shop/MarginContainer/Control" unique_id=727138325]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Shop"
+horizontal_alignment = 1
+vertical_alignment = 1
+resize_font_to_fit = true
+
+[node name="OddsChanger" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1276551191]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger" unique_id=243350517]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer" unique_id=434527036]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer/VBoxContainer" unique_id=2055265322]
+layout_mode = 2
+text = "Odds-Changer2000"
+label_settings = SubResource("LabelSettings_lhdg6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer/VBoxContainer" unique_id=533641951]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer/VBoxContainer" unique_id=823930871]
+layout_mode = 2
+text = "Current Odds:"
+label_settings = SubResource("LabelSettings_rjmle")
+
+[node name="Odds" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer/VBoxContainer" unique_id=1188891619]
+unique_name_in_owner = true
+layout_mode = 2
+text = "1.0"
+label_settings = SubResource("LabelSettings_fjbfw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OddsChanger" type="HSlider" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger/MarginContainer/VBoxContainer" unique_id=1512596720]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 11.0
+scrollable = false
+tick_count = 11
+ticks_on_borders = true
+ticks_position = 2
+
+[node name="OddsChangerLock" type="TextureRect" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger" unique_id=715648096]
+unique_name_in_owner = true
+layout_mode = 2
