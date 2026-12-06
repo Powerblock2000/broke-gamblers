@@ -195,6 +195,7 @@ text = "Shop"
 horizontal_alignment = 1
 vertical_alignment = 1
 resize_font_to_fit = true
+maximum_font_size = 80
 
 [node name="OddsChanger" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1276551191]
 layout_mode = 2
