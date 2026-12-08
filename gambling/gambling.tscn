@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://3xfy16vcr11x"]
 
-[ext_resource type="Script" uid="uid://bjx4fg2xlr0dg" path="res://Gambling/gambling.gd" id="1_lhdg6"]
-
-[sub_resource type="Theme" id="Theme_lhdg6"]
+[ext_resource type="Theme" uid="uid://nfs024kndnt" path="res://main_theme.tres" id="1_dcwfh"]
+[ext_resource type="Script" uid="uid://bjx4fg2xlr0dg" path="res://gambling/gambling.gd" id="1_e56q8"]
+[ext_resource type="PackedScene" uid="uid://chjqm44wckkrc" path="res://gambling/slots.tscn" id="3_28ix7"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lhdg6"]
 
@@ -20,8 +20,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_lhdg6")
-script = ExtResource("1_lhdg6")
+theme = ExtResource("1_dcwfh")
+script = ExtResource("1_e56q8")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1088481705]
 layout_mode = 1
@@ -103,6 +103,8 @@ text = "Scratch Off"
 [node name="Gambling Area" type="Control" parent="MarginContainer/HBoxContainer" unique_id=148032244]
 layout_mode = 2
 size_flags_horizontal = 3
+
+[node name="Slots" parent="MarginContainer/HBoxContainer/Gambling Area" unique_id=486819319 instance=ExtResource("3_28ix7")]
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=2131374234]
 custom_minimum_size = Vector2(251, 0)
@@ -243,5 +245,31 @@ ticks_on_borders = true
 ticks_position = 2
 
 [node name="OddsChangerLock" type="TextureRect" parent="MarginContainer/HBoxContainer/VBoxContainer/OddsChanger" unique_id=715648096]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=917490701]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/PanelContainer" unique_id=143246923]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=1189685712]
+layout_mode = 2
+
+[node name="MoneyIn" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=959578035]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Money in:"
+minimum_font_size = 16
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1768503845]
+layout_mode = 2
+
+[node name="MoneyInSlide" type="HSlider" parent="MarginContainer/HBoxContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=293076693]
 unique_name_in_owner = true
 layout_mode = 2

@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://chjqm44wckkrc"]
+
+[ext_resource type="Theme" uid="uid://nfs024kndnt" path="res://main_theme.tres" id="1_a5l0e"]
+[ext_resource type="Script" uid="uid://bxw1rijlrgpj3" path="res://gambling/slots_controller.gd" id="2_iwxj4"]
+
+[sub_resource type="Gradient" id="Gradient_dcwfh"]
+colors = PackedColorArray(1, 0.18, 0.18, 1, 1, 0.38, 0.38, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dcwfh"]
+gradient = SubResource("Gradient_dcwfh")
+width = 128
+height = 128
+fill_to = Vector2(1, 1)
+
+[node name="Slots" type="Window" unique_id=486819319]
+oversampling_override = 1.0
+title = "Slots"
+initial_position = 4
+size = Vector2i(300, 200)
+min_size = Vector2i(300, 200)
+theme = ExtResource("1_a5l0e")
+script = ExtResource("2_iwxj4")
+
+[node name="Control" type="Control" parent="." unique_id=745752262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1547838444]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18039216, 0.18039216, 0.18039216, 1)
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=1128883673]
+clip_children = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"ClipPanelContianer"
+
+[node name="TextureRect" type="TextureRect" parent="Control/PanelContainer" unique_id=587753851]
+layout_mode = 2
+texture = SubResource("GradientTexture2D_dcwfh")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer" unique_id=46932581]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/PanelContainer/MarginContainer" unique_id=253863364]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=2049571804]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Num1" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=717139337]
+layout_mode = 2
+text = "Num 1"
+
+[node name="Num2" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=527962617]
+layout_mode = 2
+text = "Num 2"
+
+[node name="Num3" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=329949470]
+layout_mode = 2
+text = "Num 3"
+
+[node name="Spin" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1630716679]
+layout_mode = 2
+text = "Spin!"
