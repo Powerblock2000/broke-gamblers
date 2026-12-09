@@ -1,0 +1,8 @@
+[gd_resource type="FontVariation" format=3 uid="uid://fj0jni3wcofo"]
+
+[ext_resource type="FontFile" uid="uid://drsaqllirfo6j" path="res://fonts/Federo-Regular.ttf" id="1_as774"]
+[ext_resource type="FontFile" uid="uid://b2xrfw3gyvp21" path="res://fonts/PT_Sans/PTSans-Regular.ttf" id="2_ahpwx"]
+
+[resource]
+fallbacks = Array[Font]([ExtResource("2_ahpwx")])
+base_font = ExtResource("1_as774")
